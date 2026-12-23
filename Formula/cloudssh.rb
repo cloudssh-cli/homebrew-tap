@@ -5,15 +5,15 @@
 class Cloudssh < Formula
   desc "k9s-style terminal UI to browse cloud resources and SSH into them"
   homepage "https://github.com/cloudssh-cli/cloudssh"
-  version "0.1.3"
+  version "0.2.0"
   license "MIT"
 
   depends_on "openssh" => :optional
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/cloudssh-cli/cloudssh/releases/download/v0.1.3/cloudssh_0.1.3_darwin_amd64.tar.gz"
-      sha256 "d440b0b3742a5d986cccd467e566a322f1a492731f277ee864f0220f5dfd2e3f"
+      url "https://github.com/cloudssh-cli/cloudssh/releases/download/v0.2.0/cloudssh_0.2.0_darwin_amd64.tar.gz"
+      sha256 "6791fdb1834b99533bf2b4d55530841245ded381dfe0ca99e84ce484cbe78f52"
 
       define_method(:install) do
         bin.install "cloudssh"
@@ -23,8 +23,8 @@ class Cloudssh < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/cloudssh-cli/cloudssh/releases/download/v0.1.3/cloudssh_0.1.3_darwin_arm64.tar.gz"
-      sha256 "85c86f0689147d5983ac42be2430b93944d5529dba11c3580c04c0298b17eb49"
+      url "https://github.com/cloudssh-cli/cloudssh/releases/download/v0.2.0/cloudssh_0.2.0_darwin_arm64.tar.gz"
+      sha256 "4de703a4fae415f4ae0265c2e94624c79505835c8c97439ad15e0cde61b0b003"
 
       define_method(:install) do
         bin.install "cloudssh"
@@ -37,8 +37,8 @@ class Cloudssh < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cloudssh-cli/cloudssh/releases/download/v0.1.3/cloudssh_0.1.3_linux_amd64.tar.gz"
-      sha256 "bec576c273fb0cd72b96f22c1ad993fa7581b97b71cba253b14897b0f467fac8"
+      url "https://github.com/cloudssh-cli/cloudssh/releases/download/v0.2.0/cloudssh_0.2.0_linux_amd64.tar.gz"
+      sha256 "0983c7a0b5ecc95e793382f0e276bb79e46e66715459aa9ecf046a7482b43965"
       define_method(:install) do
         bin.install "cloudssh"
         bash_completion.install "completions/cloudssh.bash" => "cloudssh"
@@ -47,8 +47,8 @@ class Cloudssh < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cloudssh-cli/cloudssh/releases/download/v0.1.3/cloudssh_0.1.3_linux_arm64.tar.gz"
-      sha256 "bc25cd4d9ea60bb8487abcb245f8b08f0e286e15a871d870cda5734ff84f42d9"
+      url "https://github.com/cloudssh-cli/cloudssh/releases/download/v0.2.0/cloudssh_0.2.0_linux_arm64.tar.gz"
+      sha256 "1c574bc1406d5466c7633155a13f44f13b75bdaa4be764f0b9a7af5b417d9c65"
       define_method(:install) do
         bin.install "cloudssh"
         bash_completion.install "completions/cloudssh.bash" => "cloudssh"
